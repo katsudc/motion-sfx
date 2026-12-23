@@ -8,13 +8,23 @@ This is an audio toolkit, not a video generator. It does not include real Discor
 
 ## Showcase / Made with AI
 
-**[▶ Open the video player](https://katsudc.github.io/motion-sfx/)**
+<div align="center">
+<p><strong>Featured — Spotify</strong></p>
+<video src="https://github.com/user-attachments/assets/bd5081b6-2da0-4015-9dd9-ae18a1c44615" width="800" controls></video>
+</div>
 
 <table>
-<tr><td width="25%" align="center"><br><br><br><strong>Instagram</strong><br><a href="https://katsudc.github.io/motion-sfx/#instagram"><img src="showcase/instagram.jpg" alt="Watch Instagram"></a></td><td width="50%" align="center"><strong>Featured — Spotify</strong><br><a href="https://katsudc.github.io/motion-sfx/#spotify"><img src="showcase/spotify.jpg" alt="Watch Spotify"></a></td><td width="25%" align="center"><br><br><br><strong>Claude Code</strong><br><a href="https://katsudc.github.io/motion-sfx/#claude-code"><img src="showcase/claude-code.jpg" alt="Watch Claude Code"></a></td></tr>
+<tr>
+<td width="50%" align="center">
+<strong>Instagram — Bir Kare Yeter</strong><br>
+<video src="https://github.com/user-attachments/assets/35b5d07b-0aa6-4990-a08f-1776b0a6986d" width="400" controls></video>
+</td>
+<td width="50%" align="center">
+<strong>Claude Code</strong><br>
+<video src="https://github.com/user-attachments/assets/1b94ba6a-6c88-4b05-bf50-bb4bfc3b449e" width="400" controls></video>
+</td>
+</tr>
 </table>
-
-Click a thumbnail to open the sound-on player.
 
 **Publication note:** These videos are shared exactly as supplied, with no additional revisions, re-editing, audio changes or re-encoding for this publication. This describes the published files, not a claim that their entire production histories contained no revisions.
 
