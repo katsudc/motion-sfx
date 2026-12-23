@@ -10,20 +10,11 @@ This is an audio toolkit, not a video generator. It does not include real Discor
 
 **[▶ Open the video player](https://katsudc.github.io/motion-sfx/)**
 
-### Featured: Spotify
-[![Watch the Spotify showcase](showcase/spotify.jpg)](https://katsudc.github.io/motion-sfx/#spotify)
+<table>
+<tr><td width="25%" align="center"><br><br><br><strong>Instagram</strong><br><a href="https://katsudc.github.io/motion-sfx/#instagram"><img src="showcase/instagram.jpg" alt="Watch Instagram"></a></td><td width="50%" align="center"><strong>Featured — Spotify</strong><br><a href="https://katsudc.github.io/motion-sfx/#spotify"><img src="showcase/spotify.jpg" alt="Watch Spotify"></a></td><td width="25%" align="center"><br><br><br><strong>Claude Code</strong><br><a href="https://katsudc.github.io/motion-sfx/#claude-code"><img src="showcase/claude-code.jpg" alt="Watch Claude Code"></a></td></tr>
+</table>
 
-[▶ Watch with sound](https://katsudc.github.io/motion-sfx/#spotify)
-
-### Instagram — Bir Kare Yeter
-[![Watch the Instagram showcase](showcase/instagram.jpg)](https://katsudc.github.io/motion-sfx/#instagram)
-
-[▶ Watch with sound](https://katsudc.github.io/motion-sfx/#instagram)
-
-### Claude Code
-[![Watch the Claude Code showcase](showcase/claude-code.jpg)](https://katsudc.github.io/motion-sfx/#claude-code)
-
-[▶ Watch with sound](https://katsudc.github.io/motion-sfx/#claude-code)
+Click a thumbnail to open the sound-on player.
 
 **Publication note:** These videos are shared exactly as supplied, with no additional revisions, re-editing, audio changes or re-encoding for this publication. This describes the published files, not a claim that their entire production histories contained no revisions.
 
