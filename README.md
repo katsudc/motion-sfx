@@ -1,5 +1,7 @@
 # Motion SFX
 
+[![Validation](https://github.com/katsudc/motion-sfx/actions/workflows/validate.yml/badge.svg)](https://github.com/katsudc/motion-sfx/actions/workflows/validate.yml)
+
 [![Release](https://img.shields.io/github/v/release/katsudc/motion-sfx)](https://github.com/katsudc/motion-sfx/releases/latest) [![Stars](https://img.shields.io/github/stars/katsudc/motion-sfx)](https://github.com/katsudc/motion-sfx/stargazers)
 
 414 categorized sound effects and a music-first sound design skill for Claude Code, Remotion and other coding agents. Search locally, plan precise cue timings, and keep your edit focused on the music.
