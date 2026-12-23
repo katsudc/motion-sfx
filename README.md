@@ -1,6 +1,8 @@
-# Motion SFX · 1.1
+# Motion SFX
 
-A local, searchable sound library and agent skill for UI motion, kinetic typography and commercial edits.
+[![Release](https://img.shields.io/github/v/release/katsudc/motion-sfx)](https://github.com/katsudc/motion-sfx/releases/latest) [![Stars](https://img.shields.io/github/stars/katsudc/motion-sfx)](https://github.com/katsudc/motion-sfx/stargazers)
+
+414 categorized sound effects and a music-first sound design skill for Claude Code, Remotion and other coding agents. Search locally, plan precise cue timings, and keep your edit focused on the music.
 
 **414 WAV assets · 14 categories · 48 kHz / 24 bit**
 
@@ -29,6 +31,21 @@ This is an audio toolkit, not a video generator. It does not include real Discor
 **Publication note:** These videos are shared exactly as supplied, with no additional revisions, re-editing, audio changes or re-encoding for this publication. This describes the published files, not a claim that their entire production histories contained no revisions.
 
 These are creator-submitted showcase examples, not proof that this SFX library alone produced them. Their music, footage, artwork and brand assets are NOT covered by this repository's CC0 toolkit license. No affiliation or endorsement is implied. See [media notice](showcase/NOTICE.md). File hashes are recorded in [manifest.json](showcase/manifest.json).
+
+## Quick start
+
+**[Download the clean skill package](https://github.com/katsudc/motion-sfx/releases/latest)** — includes audio, catalogs, instructions and Python tools; excludes showcase videos.
+
+Extract the archive. For a project-local Claude Code skill, place its contents at:
+
+```text
+your-project/.claude/skills/motion-sfx/SKILL.md
+your-project/.claude/skills/motion-sfx/audio/
+```
+
+Then ask: **“Use the motion-sfx skill to sound-design my edit. Keep the music intact and show me a sound-on preview first.”**
+
+For other agents, explicitly point them to SKILL.md. Python tools require Python 3.10+ with no third-party dependencies. A renderer or audio mixer is not included.
 
 ## Installation
 
@@ -64,3 +81,12 @@ See **CREDITS.md**, **sources/index.json**, source license notes and **LICENSE**
 The demo, HTML browser and temporary QA output are intentionally excluded.
 
 Run the commands above. Preserve SHA256.txt when distributing. Do not commit account data, local machine paths, private reference videos, user music or API credentials. If you change any shipped file, regenerate its checksums before release.
+
+
+## Feedback and contributions
+
+- [Report a bug or request a sound](https://github.com/katsudc/motion-sfx/issues/new/choose)
+- [Discuss workflows and share results](https://github.com/katsudc/motion-sfx/discussions)
+- [Contribution guide](CONTRIBUTING.md)
+
+If this toolkit helps your project, a star makes it easier for others to find. Feedback with sound IDs and concrete timing examples is especially welcome.
